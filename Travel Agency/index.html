@@ -1,0 +1,173 @@
+!DOCTYPE html
+html lang=en
+head
+  meta charset=UTF-8
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  titleTravel Agencytitle
+  !-- Bootstrap CSS --
+  link href=httpsstackpath.bootstrapcdn.combootstrap4.3.1cssbootstrap.min.css rel=stylesheet
+  style
+     Custom styles 
+    .hero {
+      background-image url('httpsvia.placeholder.com1600x600text=Travel+Destination');
+      background-size cover;
+      background-position center;
+      height 500px;
+    }
+  style
+head
+body
+
+  !-- Navbar Section --
+  nav class=navbar navbar-expand-lg navbar-dark bg-dark
+    a class=navbar-brand href=#Travel Agencya
+    button class=navbar-toggler type=button data-toggle=collapse data-target=#navbarNav aria-controls=navbarNav aria-expanded=false aria-label=Toggle navigation
+      span class=navbar-toggler-iconspan
+    button
+    div class=collapse navbar-collapse id=navbarNav
+      ul class=navbar-nav ml-auto
+        li class=nav-itema class=nav-link href=#homeHomeali
+        li class=nav-itema class=nav-link href=#destinationsDestinationsali
+        li class=nav-itema class=nav-link href=#toursToursali
+        li class=nav-itema class=nav-link href=#contactContactali
+      ul
+    div
+  nav
+
+  !-- Hero Section --
+  section class=hero d-flex justify-content-center align-items-center text-center text-white
+    div
+      h1Explore the World with Ush1
+      pYour dream vacation starts herep
+      a href=#destinations class=btn btn-primaryStart Exploringa
+    div
+  section
+
+  !-- Destinations Section --
+  section id=destinations class=container py-5
+    h2 class=text-center mb-4Popular Destinationsh2
+    div class=row
+      div class=col-md-4
+        div class=card
+          img src=httpsvia.placeholder.com300x200text=Destination+1 class=card-img-top alt=Destination 1
+          div class=card-body
+            h5 class=card-titleDestination 1h5
+            p class=card-textA beautiful place for a relaxing vacation.p
+            a href=# class=btn btn-primaryLearn Morea
+          div
+        div
+      div
+      div class=col-md-4
+        div class=card
+          img src=httpsvia.placeholder.com300x200text=Destination+2 class=card-img-top alt=Destination 2
+          div class=card-body
+            h5 class=card-titleDestination 2h5
+            p class=card-textExperience the adventure of a lifetime.p
+            a href=# class=btn btn-primaryLearn Morea
+          div
+        div
+      div
+      div class=col-md-4
+        div class=card
+          img src=httpsvia.placeholder.com300x200text=Destination+3 class=card-img-top alt=Destination 3
+          div class=card-body
+            h5 class=card-titleDestination 3h5
+            p class=card-textA tropical paradise waiting for you.p
+            a href=# class=btn btn-primaryLearn Morea
+          div
+        div
+      div
+    div
+  section
+
+  !-- Tours Section --
+  section id=tours class=container py-5
+    h2 class=text-center mb-4Tour Packagesh2
+    div id=accordion
+      div class=card
+        div class=card-header
+          h5 class=mb-0
+            button class=btn btn-link data-toggle=collapse data-target=#tour1 aria-expanded=true aria-controls=tour1
+              Tour 1 Adventure Trip
+            button
+          h5
+        div
+        div id=tour1 class=collapse show data-parent=#accordion
+          div class=card-body
+            A thrilling adventure tour through scenic landscapes.
+            a href=#View Detailsa
+          div
+        div
+      div
+      div class=card
+        div class=card-header
+          h5 class=mb-0
+            button class=btn btn-link collapsed data-toggle=collapse data-target=#tour2 aria-expanded=false aria-controls=tour2
+              Tour 2 Beach Getaway
+            button
+          h5
+        div
+        div id=tour2 class=collapse data-parent=#accordion
+          div class=card-body
+            Relax on some of the most beautiful beaches in the world.
+            a href=#View Detailsa
+          div
+        div
+      div
+      div class=card
+        div class=card-header
+          h5 class=mb-0
+            button class=btn btn-link collapsed data-toggle=collapse data-target=#tour3 aria-expanded=false aria-controls=tour3
+              Tour 3 Cultural Exploration
+            button
+          h5
+        div
+        div id=tour3 class=collapse data-parent=#accordion
+          div class=card-body
+            Immerse yourself in the rich culture and history of various destinations.
+            a href=#View Detailsa
+          div
+        div
+      div
+    div
+  section
+
+  !-- Contact Section --
+  section id=contact class=container py-5
+    h2 class=text-center mb-4Contact Ush2
+    form
+      div class=form-group
+        label for=nameNamelabel
+        input type=text class=form-control id=name required
+      div
+      div class=form-group
+        label for=emailEmaillabel
+        input type=email class=form-control id=email required
+      div
+      div class=form-group
+        label for=destinationDestination of Interestlabel
+        input type=text class=form-control id=destination
+      div
+      div class=form-group
+        label for=messageMessagelabel
+        textarea class=form-control id=message rows=4textarea
+      div
+      button type=submit class=btn btn-primarySubmitbutton
+    form
+  section
+
+  !-- Footer Section --
+  footer class=text-center bg-dark text-white py-4
+    p&copy; 2026 Travel Agency  All rights reservedp
+    div
+      a href=# class=btn btn-social-icon btn-facebookFa
+      a href=# class=btn btn-social-icon btn-twitterTa
+    div
+  footer
+
+  !-- Bootstrap JS & jQuery --
+  script src=httpscode.jquery.comjquery-3.5.1.slim.min.jsscript
+  script src=httpscdn.jsdelivr.netnpm@popperjscore@2.5.2distumdpopper.min.jsscript
+  script src=httpsstackpath.bootstrapcdn.combootstrap4.5.2jsbootstrap.min.jsscript
+body
+html

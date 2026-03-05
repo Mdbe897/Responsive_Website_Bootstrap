@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Website</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Custom styles */
+    .hero {
+      background-image: url('https://via.placeholder.com/1600x600?text=Delicious+Dishes');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="#">Restaurant Name</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero d-flex justify-content-center align-items-center text-center text-white">
+    <div>
+      <h1>Welcome to Our Restaurant</h1>
+      <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="container py-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x200?text=Dish+1" class="card-img-top" alt="Dish 1">
+          <div class="card-body">
+            <h5 class="card-title">Dish 1</h5>
+            <p class="card-text">A delicious description of dish 1.</p>
+            <p class="price">$12.99</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x200?text=Dish+2" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="card-title">Dish 2</h5>
+            <p class="card-text">A delicious description of dish 2.</p>
+            <p class="price">$15.99</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x200?text=Dish+3" class="card-img-top" alt="Dish 3">
+          <div class="card-body">
+            <h5 class="card-title">Dish 3</h5>
+            <p class="card-text">A delicious description of dish 3.</p>
+            <p class="price">$18.99</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="container py-5">
+    <h2 class="text-center mb-4">About Us</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <img src="https://via.placeholder.com/500x300?text=Restaurant+Image" class="img-fluid" alt="About Us">
+      </div>
+      <div class="col-md-6">
+        <p>Our restaurant offers the finest dining experience with a variety of dishes to satisfy your taste. We use the freshest ingredients to prepare delicious meals for our customers. Whether you’re looking for a cozy meal or hosting an event, we’ve got you covered!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" class="form-control" id="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea class="form-control" id="message" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="text-center bg-light py-4">
+    <p>&copy; 2026 Restaurant Name | All rights reserved</p>
+    <div>
+      <a href="#" class="btn btn-social-icon btn-facebook">F</a>
+      <a href="#" class="btn btn-social-icon btn-twitter">T</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS & jQuery -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
